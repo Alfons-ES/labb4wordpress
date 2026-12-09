@@ -1,0 +1,56 @@
+:root{--djup:#0f3b46;--is:#e9f2f3;--gul:#ffc933;--bla:#4f7a85;--svart:#12232a;--vit:#fff;--max:68rem}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font:1.0625rem/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--svart);background:var(--vit)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2;color:var(--djup);margin:0 0 .6em}
+h1{font-size:clamp(2rem,5vw,3.4rem)}h2{font-size:clamp(1.5rem,3vw,2.1rem)}h3{font-size:1.25rem}
+p{margin:0 0 1em;max-width:65ch}
+a{color:var(--djup)}
+img{max-width:100%;height:auto;display:block}
+:focus-visible{outline:3px solid var(--gul);outline-offset:3px}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--gul);padding:.5rem 1rem;z-index:10}
+.site-header{background:var(--vit);border-bottom:4px solid var(--gul);position:sticky;top:0;z-index:5}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.6rem}
+.site-header img{height:2.6rem;width:auto}
+#huvudmeny ul{list-style:none;margin:0;padding:0;display:flex;gap:.25rem}
+#huvudmeny a{display:block;padding:.5rem .9rem;text-decoration:none;font-weight:600;color:var(--djup);border-radius:.25rem}
+#huvudmeny a:hover{background:var(--is)}
+#huvudmeny a[aria-current="page"]{background:var(--djup);color:var(--vit)}
+.menyknapp{display:none;background:var(--djup);color:var(--vit);border:0;padding:.55rem .9rem;font:inherit;font-weight:600;border-radius:.25rem;cursor:pointer}
+.hero{background:var(--djup);color:var(--vit);padding-block:3rem}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.hero h1{color:var(--vit)}.hero p{font-size:1.2rem}
+.hero img{border-radius:.5rem}
+.knapp{display:inline-block;background:var(--gul);color:var(--svart);font-weight:700;text-decoration:none;padding:.8rem 1.5rem;border:0;border-radius:.25rem;font-size:1rem;cursor:pointer}
+.knapp:hover{background:#ffd75e}
+.sida-rubrik{background:var(--is);padding-block:2.5rem;border-bottom:1px solid #cfe3e6}
+.sida-rubrik h1{margin:0 0 .3em}.sida-rubrik p{margin:0}
+section.block{padding-block:3rem}
+section.block.ljus{background:var(--is)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.5rem}
+.kort{background:var(--vit);border:1px solid #cfe3e6;border-radius:.5rem;overflow:hidden;display:flex;flex-direction:column}
+.kort img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.kort .innehall{padding:1.1rem 1.25rem 1.4rem}
+.kort .pris{font-weight:700;color:var(--djup);font-size:1.15rem}
+.datum{color:var(--bla);font-size:.9rem;margin:0 0 .3em}
+.person{text-align:center}.person img{width:9rem;height:9rem;border-radius:50%;margin:0 auto 1rem}
+.person p{margin-inline:auto}
+.tva{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:start}
+form.kontakt{background:var(--is);padding:1.75rem;border-radius:.5rem;display:grid;gap:1.1rem}
+.falt{display:grid;gap:.35rem}
+label{font-weight:600}
+input,select,textarea{font:inherit;padding:.7rem .8rem;border:2px solid var(--bla);border-radius:.25rem;background:var(--vit);width:100%}
+input:focus,select:focus,textarea:focus{border-color:var(--djup);outline:3px solid var(--gul)}
+textarea{min-height:9rem;resize:vertical}
+.kryss{display:flex;gap:.6rem;align-items:flex-start;font-weight:400}.kryss input{width:auto;margin-top:.45rem}
+.site-footer{background:var(--svart);color:var(--is);padding-block:2.5rem;margin-top:0}
+.site-footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1.5rem}
+.site-footer h2{color:var(--gul);font-size:1.1rem}.site-footer a{color:var(--is)}
+.site-footer p{margin:0 0 .4em}
+@media (max-width:48rem){
+ .menyknapp{display:block}
+ #huvudmeny{display:none;position:absolute;left:0;right:0;top:100%;background:var(--vit);border-bottom:4px solid var(--gul)}
+ #huvudmeny.oppen{display:block}
+ #huvudmeny ul{flex-direction:column;padding:.5rem 1rem 1rem}
+ .hero .wrap,.tva{grid-template-columns:1fr}
+}
